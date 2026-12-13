@@ -6,7 +6,7 @@
 
 GitHub Actions **Desktop builds №2**, запуск `38946709900`: **success**.
 
-https://github.com/MikhailMostWanted/kadro/actions/runs/38946709900
+https://github.com/MikhailMostWanted/wanted-view/actions/runs/38946709900
 
 | Среда | Компиляция | CTest: core + ui | Упаковка | Запуск установленного пакета: PNG + декодирование MJPEG AVI |
 |---|---|---|---|---|
